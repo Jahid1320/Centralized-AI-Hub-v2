@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centralized AI Hub</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply Inter font as the default sans-serif font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Custom scrollbar for chat messages */
+        #chat-messages::-webkit-scrollbar {
+            width: 6px;
+        }
+        #chat-messages::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        #chat-messages::-webkit-scrollbar-thumb {
+            background: #a8a8a8;
+            border-radius: 10px;
+        }
+        #chat-messages::-webkit-scrollbar-thumb:hover {
+            background: #888;
+        }
+
+        /* Hide the chat window by default */
+        #chat-window {
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        /* Simple animation for chat toggle button */
+        #chat-toggle:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header Navigation -->
+    <header class="bg-white shadow-sm">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="flex-shrink-0">
+                <h1 class="text-2xl font-bold text-blue-600">AI Hub</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-600 hover:text-blue-600 font-medium">Home</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 font-medium">Services</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 font-medium">About</a>
+                <a href="#" class="text-gray-600 hover:text-blue-600 font-medium">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-white py-20 md:py-32">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
+                    Centralized AI Support
+                </h2>
+                <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                    Your single point of contact for intelligent reporting and support across all key departments. Get instant answers, powered by AI.
+                </p>
+                <button id="cta-button" class="mt-8 px-8 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 transition duration-300">
+                    Get Started
+                </button>
+            </div>
+        </section>
+
+        <!-- Supported Departments Section -->
+        <section class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl font-bold text-center text-gray-900 mb-12">
+                    Supporting Every Facet of Your Business
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 lg:gap-8">
+                    
+                    <!-- Department Card: WFM -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">WFM</h4>
+                        <p class="mt-2 text-gray-600 text-sm">Workforce Management</p>
+                    </div>
+                    
+                    <!-- Department Card: MI -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">MI</h4>
+                        <p class="mt-2 text-gray-600 text-sm">Management Information</p>
+                    </div>
+
+                    <!-- Department Card: HR -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">HR</h4>
+                        <p class="mt-2 text-gray-600 text-sm">Human Resources</p>
+                    </div>
+
+                    <!-- Department Card: Finance -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">Finance</h4>
+                        <p class="mt-2 text-gray-600 text-sm">Financial Reporting</p>
+                    </div>
+
+                    <!-- Department Card: IT -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">IT</h4>
+                        <p class="mt-2 text-gray-600 text-sm">IT & Systems Support</p>
+                    </div>
+
+                    <!-- Department Card: Operations -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center transition-transform transform hover:scale-105">
+                        <h4 class="text-xl font-semibold text-blue-700">Operations</h4>
+                        <p class="mt-2 text-gray-600 text-sm">Operational Reporting</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Centralized AI Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 
+      CHATBOT WIDGET 
+    -->
+    <div class="fixed bottom-4 left-4 z-50">
+        <!-- Chat Toggle Button -->
+        <button id="chat-toggle" class="bg-blue-600 text-white w-16 h-16 rounded-full shadow-xl flex items-center justify-center transition-transform duration-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+        </button>
+
+        <!-- Chat Window -->
+        <div id="chat-window" class="hidden absolute bottom-20 left-0 w-80 sm:w-96 h-[500px] bg-white rounded-xl shadow-2xl flex flex-col origin-bottom-left">
+            <!-- Chat Header -->
+            <div class="bg-blue-600 text-white p-4 rounded-t-xl flex justify-between items-center">
+                <h3 class="font-bold text-lg">AI Support Assistant</h3>
+                <button id="close-chat" class="text-white hover:text-gray-200">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3">
+                <!-- Messages will be injected here by JavaScript -->
+                <!-- Example Bot Message:
+                <div class="flex">
+                    <div class="bg-gray-200 text-gray-800 p-3 rounded-lg max-w-[80%] break-words">
+                        Welcome! Please enter your email address to begin.
+                    </div>
+                </div>
+                -->
+                <!-- Example User Message:
+                <div class="flex justify-end">
+                    <div class="bg-blue-500 text-white p-3 rounded-lg max-w-[80%] break-words">
+                        user@example.com
+                    </div>
+                </div>
+                -->
+            </div>
+
+            <!-- Typing Indicator -->
+            <div id="typing-indicator" class="p-4 pt-0 hidden">
+                <span class="text-sm text-gray-500 italic">AI Assistant is typing...</span>
+            </div>
+
+            <!-- Chat Input -->
+            <div class="p-3 border-t border-gray-200 flex space-x-2">
+                <input type="text" id="chat-input" placeholder="Type your message..." class="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button id="send-button" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
+                    Send
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+        // --- DOM Element References ---
+        const chatToggle = document.getElementById('chat-toggle');
+        const ctaButton = document.getElementById('cta-button');
+        const chatWindow = document.getElementById('chat-window');
+        const closeChat = document.getElementById('close-chat');
+        const messagesContainer = document.getElementById('chat-messages');
+        const chatInput = document.getElementById('chat-input');
+        const sendButton = document.getElementById('send-button');
+        const typingIndicator = document.getElementById('typing-indicator');
+
+        // --- Chatbot Configuration ---
+        const webhookUrl = "https://sure-heavily-cod.ngrok-free.app/webhook-test/94618b2e-09f7-40d6-9e6b-b06b65556f7d";
+        const initialBotMessage = "Welcome! Please enter your email address to begin.";
+
+        // --- State ---
+        let messages = []; // To keep track of the conversation
+        let isChatOpen = false;
+
+        // --- Functions ---
+
+        /**
+         * Toggles the chat window visibility.
+         */
+        function toggleChat() {
+            isChatOpen = !isChatOpen;
+            chatWindow.classList.toggle('hidden');
+            
+            // If this is the first time opening the chat, add the welcome message
+            if (isChatOpen && messages.length === 0) {
+                addMessageToChat('bot', initialBotMessage);
+            }
+        }
+
+        /**
+         * Adds a message to the chat UI.
+         * @param {string} sender - 'user' or 'bot'
+         * @param {string} text - The message content
+         */
+        function addMessageToChat(sender, text) {
+            // Add to state
+            messages.push({ sender, text });
+
+            // Create message element
+            const messageWrapper = document.createElement('div');
+            const messageEl = document.createElement('div');
+            
+            messageEl.textContent = text;
+            messageEl.className = "p-3 rounded-lg max-w-[85%] break-words";
+
+            if (sender === 'user') {
+                messageWrapper.className = "flex justify-end";
+                messageEl.classList.add('bg-blue-500', 'text-white');
+            } else {
+                messageWrapper.className = "flex justify-start";
+                messageEl.classList.add('bg-gray-200', 'text-gray-800');
+            }
+
+            messageWrapper.appendChild(messageEl);
+            messagesContainer.appendChild(messageWrapper);
+
+            // Scroll to the bottom
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        /**
+         * Handles sending the user's message.
+         */
+        async function handleSendMessage() {
+            const text = chatInput.value.trim();
+            if (text === "") return;
+
+            // Add user's message to UI
+            addMessageToChat('user', text);
+
+            // Clear input
+            chatInput.value = "";
+
+            // Show typing indicator
+            typingIndicator.classList.remove('hidden');
+
+            try {
+                // Call the webhook
+                const response = await callWebhook(text);
+                
+                // Extract reply (assuming webhook returns JSON with a 'reply' or 'text' key)
+                const botReply = response.reply || response.text || "Sorry, I didn't understand that.";
+                
+                // Add bot's reply to UI
+                addMessageToChat('bot', botReply);
+
+            } catch (error) {
+                console.error("Error calling webhook:", error);
+                addMessageToChat('bot', "Sorry, I'm having trouble connecting. Please try again later.");
+            } finally {
+                // Hide typing indicator
+                typingIndicator.classList.add('hidden');
+            }
+        }
+
+        /**
+         * Calls the webhook with the user's message.
+         * @param {string} messageText - The user's message
+         * @returns {Promise<object>} - A promise that resolves to an object with a 'reply' or 'text' key.
+         */
+        async function callWebhook(messageText) {
+            const payload = {
+                message: messageText
+                // You can add more context here, e.g., a session ID
+            };
+
+            const response = await fetch(webhookUrl, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+            });
+
+            if (!response.ok) {
+                throw new Error(`Webhook request failed with status ${response.status} ${response.statusText}`);
+            }
+
+            // Get the response as text first to avoid JSON parsing errors on empty bodies
+            const responseText = await response.text();
+
+            if (!responseText) {
+                // The response body is empty.
+                console.warn("Webhook returned an empty response.");
+                // Return an object that results in the default "didn't understand" message.
+                return { reply: null, text: null }; 
+            }
+
+            try {
+                // Now, try to parse the text as JSON
+                const jsonData = JSON.parse(responseText);
+                return jsonData;
+            } catch (jsonError) {
+                // The response was not empty, but it wasn't valid JSON.
+                // It might be plain text. Let's return it as the 'reply'.
+                console.warn("Webhook response was not valid JSON. Treating as plain text.", responseText);
+                return { reply: responseText, text: responseText };
+            }
+        }
+
+        // --- Event Listeners ---
+        document.addEventListener('DOMContentLoaded', () => {
+            // Toggle chat window
+            chatToggle.addEventListener('click', toggleChat);
+            closeChat.addEventListener('click', toggleChat);
+            
+            // The "Get Started" button also opens the chat
+            ctaButton.addEventListener('click', () => {
+                if (!isChatOpen) {
+                    toggleChat();
+                }
+            });
+
+            // Send message
+            sendButton.addEventListener('click', handleSendMessage);
+            chatInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault(); // Prevent form submission
+                    handleSendMessage();
+                }
+            });
+        });
+
+    </script>
+</body>
+</html>
